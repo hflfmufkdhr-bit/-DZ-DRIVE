@@ -1,1 +1,51 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DZ DRIVE 🇩🇿</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;overflow:hidden;background:#18212a;font-family:Arial}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+#speed{
+position:absolute;top:15px;right:15px;
+color:white;background:#111c;padding:12px;
+border-radius:12px;font-size:20px
+}
+.controls{
+position:absolute;bottom:20px;left:0;right:0;
+display:flex;justify-content:space-between;
+padding:15px;pointer-events:none
+}
+.group{display:flex;gap:12px;pointer-events:auto}
+button{
+width:65px;height:65px;border:2px solid white;
+border-radius:18px;background:#172b45cc;
+color:white;font-size:25px;touch-action:none
+}
+button.on{background:#d22}
+h2{
+position:absolute;top:10px;left:15px;
+color:white;font-size:17px
+}
+</style>
+</head>
+<body>
+<h2>DZ DRIVE 🇩🇿</h2>
+<div id="speed">0 كم/س</div>
+<div class="controls">
+<div class="group">
+<button data-key="left">◀</button>
+<button data-key="right">▶</button>
+</div>
+<div class="group">
+<button data-key="brake">فرامل</button>
+<button data-key="gas">▲</button>
+</div>
+</div>
+<canvas id="game"></canvas>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
